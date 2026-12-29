@@ -5,7 +5,7 @@ confluent-kafka==2.16.2
 fastapi==0.165.0
 h11==0.16.0
 httptools==0.9.0
-idna==3.20
+idna==3.22
 pydantic==2.14.4
 pydantic_core==2.50.5
 python-dotenv==1.2.4
